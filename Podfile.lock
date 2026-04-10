@@ -1,0 +1,68 @@
+PODS:
+  - AFNetworking (4.0.1):
+    - AFNetworking/NSURLSession (= 4.0.1)
+    - AFNetworking/Reachability (= 4.0.1)
+    - AFNetworking/Security (= 4.0.1)
+    - AFNetworking/Serialization (= 4.0.1)
+    - AFNetworking/UIKit (= 4.0.1)
+  - AFNetworking/NSURLSession (4.0.1):
+    - AFNetworking/Reachability
+    - AFNetworking/Security
+    - AFNetworking/Serialization
+  - AFNetworking/Reachability (4.0.1)
+  - AFNetworking/Security (4.0.1)
+  - AFNetworking/Serialization (4.0.1)
+  - AFNetworking/UIKit (4.0.1):
+    - AFNetworking/NSURLSession
+  - Masonry (1.1.0)
+  - SAMKeychain (1.5.3)
+  - SDWebImage (5.21.1):
+    - SDWebImage/Core (= 5.21.1)
+  - SDWebImage/Core (5.21.1)
+  - SVProgressHUD (2.3.1):
+    - SVProgressHUD/Core (= 2.3.1)
+  - SVProgressHUD/Core (2.3.1)
+  - Toast (4.1.1)
+  - YYKit (1.0.9):
+    - YYKit/no-arc (= 1.0.9)
+  - YYKit/no-arc (1.0.9)
+
+DEPENDENCIES:
+  - AFNetworking (from `https://github.com/crasowas/AFNetworking.git`)
+  - Masonry
+  - SAMKeychain
+  - SDWebImage
+  - SVProgressHUD (~> 2.3.1)
+  - Toast (~> 4.1.1)
+  - YYKit
+
+SPEC REPOS:
+  trunk:
+    - Masonry
+    - SAMKeychain
+    - SDWebImage
+    - SVProgressHUD
+    - Toast
+    - YYKit
+
+EXTERNAL SOURCES:
+  AFNetworking:
+    :git: https://github.com/crasowas/AFNetworking.git
+
+CHECKOUT OPTIONS:
+  AFNetworking:
+    :commit: cad86a0bd363f4c65086193addbb004d2c0a7718
+    :git: https://github.com/crasowas/AFNetworking.git
+
+SPEC CHECKSUMS:
+  AFNetworking: 07fdd55e08bfc815311d558d62b0f9660ef83d1e
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  SAMKeychain: 483e1c9f32984d50ca961e26818a534283b4cd5c
+  SDWebImage: f29024626962457f3470184232766516dee8dfea
+  SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
+  Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
+  YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
+
+PODFILE CHECKSUM: f13a7eedbac8f2d02de1c13b4cac5dbce1cbdace
+
+COCOAPODS: 1.16.2
